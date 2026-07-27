@@ -33,20 +33,8 @@ public class Lesson05_RelationalPattern
     {
         PrintHeading("Traditional Relational Matching");
 
-        Patient patient = new()
-        {
-            Id = 1,
-            Name = "John Doe",
-            Age = 17,
-            IsActive = true
-        };
-
-        Appointment appointment = new()
-        {
-            Id = 1,
-            Status = AppointmentStatus.Completed,
-            Patient = patient
-        };
+        Patient patient = Pattern_matching.TestData.SampleData.Patient01;
+        Appointment appointment = Pattern_matching.TestData.SampleData.Appointment01;
 
         if (appointment.Patient != null && appointment.Patient.Age < 18 && appointment.Status == AppointmentStatus.Completed)
         {
@@ -62,19 +50,8 @@ public class Lesson05_RelationalPattern
     public static void RelationalPatternMatching()
     {
         PrintHeading("Relational Pattern Matching");
-        Patient patient = new()
-        {
-            Id = 1,
-            Name = "John Relation Doe",
-            Age = 17,
-            IsActive = true
-        };
-        Appointment appointment = new()
-        {
-            Id = 1,
-            Status = AppointmentStatus.Completed,
-            Patient = patient
-        };
+        Patient patient = Pattern_matching.TestData.SampleData.Patient01;
+        Appointment appointment = Pattern_matching.TestData.SampleData.Appointment01;
 
         if(appointment is
             {

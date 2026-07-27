@@ -34,22 +34,10 @@ public class Lesson04_PropertyPatterns
     {
         PrintHeading("Traditional Property Matching");
 
-        //Patient Instance
-        Patient patient = new()
-        {
-            Id = 1,
-            Name = "John Doe",
-            Age = 17,
-            IsActive = true
-        };
-
+        // Use shared test data
+        Patient patient = Pattern_matching.TestData.SampleData.Patient01;
         // Appointment Instance
-        Appointment appointment = new()
-        {
-            Id = 1,
-            Status = AppointmentStatus.Completed,
-            Patient = patient
-        };
+        Appointment appointment = Pattern_matching.TestData.SampleData.Appointment01;
 
         if (patient is not null && appointment.Status == AppointmentStatus.Completed && patient.Age <= 18)
         {
@@ -60,19 +48,8 @@ public class Lesson04_PropertyPatterns
     public static void PropertyPatternMatching()
     {
         PrintHeading("Property Pattern Matching");
-        Patient patient = new()
-        {
-            Id = 1,
-            Name = "John Doe",
-            Age = 17,
-            IsActive = true
-        };
-        Appointment appointment = new()
-        {
-            Id = 1,
-            Status = AppointmentStatus.Completed,
-            Patient = patient
-        };
+        Patient patient = Pattern_matching.TestData.SampleData.Patient01;
+        Appointment appointment = Pattern_matching.TestData.SampleData.Appointment01;
 
         if (appointment is
             {

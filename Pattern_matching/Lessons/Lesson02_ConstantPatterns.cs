@@ -32,12 +32,8 @@ public class Lesson02_ConstantPatterns
     public static void PrimitiveValueMatching()
     {
         PrintHeading("Primitive Value Matching");
-        Patient pat = new()
-        {
-            Id = 1,
-            Name = "John Doe",
-            Age = 18
-        };
+        // Use shared sample patient with age 18
+        Patient pat = Pattern_matching.TestData.SampleData.DefaultPatient;
 
         
         if(pat.Age == 18)
@@ -67,13 +63,7 @@ public class Lesson02_ConstantPatterns
     public static void EnumMatching()
     {
         PrintHeading("Enum Matching");
-        var patient = new Patient
-        {
-            Id = 1,
-            Name = "John Doe",
-            Age = 18
-        };
-
+        var patient = Pattern_matching.TestData.SampleData.DefaultPatient;
         var appt = new Appointment
         {
             Id = 2,
@@ -108,11 +98,7 @@ public class Lesson02_ConstantPatterns
         }
 
 
-        patient = new Patient{
-            Id = 1,
-            Name = "John Doe",
-            Age = 18
-        };
+        patient = Pattern_matching.TestData.SampleData.DefaultPatient;
 
         if(patient != null) 
         { 
